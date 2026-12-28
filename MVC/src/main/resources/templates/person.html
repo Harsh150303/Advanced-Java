@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Person Form</title>
+</head>
+<body>
+
+    <h2>Enter Person Details</h2>
+
+    <form th:action="@{/person}"
+          th:object="${person}"
+          method="post">
+
+        Name:
+        <input type="text" th:field="*{name}" required>
+
+        <br><br>
+
+        Address:
+        <input type="text" th:field="*{address}" required>
+
+        <br><br>
+
+        Age:
+        <input type="number" th:field="*{age}" required>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
